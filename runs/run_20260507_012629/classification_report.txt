@@ -1,0 +1,12 @@
+Run: 20260507_012629
+ROC-AUC: 0.9986
+Threshold: 1.000
+
+              precision    recall  f1-score   support
+
+           0       0.89      1.00      0.94    226583
+           1       1.00      0.80      0.89    133239
+
+    accuracy                           0.92    359822
+   macro avg       0.95      0.90      0.92    359822
+weighted avg       0.93      0.92      0.92    359822
