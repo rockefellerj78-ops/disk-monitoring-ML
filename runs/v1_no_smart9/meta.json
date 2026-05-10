@@ -1,0 +1,11 @@
+{
+  "date": "",
+  "horizon_days": 0,
+  "features": [],
+  "excluded": [],
+  "auc": 0.755,
+  "threshold": 0.35,
+  "recall": 0.80,
+  "precision": 0.0,
+  "note": ""
+}
